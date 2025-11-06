@@ -1,0 +1,821 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.854022,
+          18.531754
+        ]
+      },
+      "properties": {
+        "id": 1,
+        "name": "Patil Estate (near Mutha river)",
+        "note": "Slum pocket along Mutha; repeated evacuations/vehicle submersion",
+        "sources": "IndianExpress, PMC, TimesOfIndia",
+        "latitude": 18.531754,
+        "longitude": 73.854022
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.8383,
+          18.5158
+        ]
+      },
+      "properties": {
+        "id": 2,
+        "name": "Pulachi Wadi / Deccan (near Mutha)",
+        "note": "Deccan low-lying pocket near riverbed",
+        "sources": "FreePressJournal, IndianExpress",
+        "latitude": 18.5158,
+        "longitude": 73.8383
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.863224,
+          18.539771
+        ]
+      },
+      "properties": {
+        "id": 3,
+        "name": "Sangamwadi (Mula-Mutha confluence)",
+        "note": "Riverside confluence; historical inundations",
+        "sources": "IndianExpress, news reports",
+        "latitude": 18.539771,
+        "longitude": 73.863224
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.82,
+          18.508
+        ]
+      },
+      "properties": {
+        "id": 4,
+        "name": "Sinhagad Road — Vitthalwadi / Ekta Nagar",
+        "note": "Sections along Sinhagad Road flash flood",
+        "sources": "TimesOfIndia, PMC",
+        "latitude": 18.508,
+        "longitude": 73.82
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.86898,
+          18.445089
+        ]
+      },
+      "properties": {
+        "id": 5,
+        "name": "Katraj Lake outfall / Katraj low pockets",
+        "note": "Katraj drainage and lake overflow spots",
+        "sources": "Local news",
+        "latitude": 18.445089,
+        "longitude": 73.86898
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.917167,
+          18.550441
+        ]
+      },
+      "properties": {
+        "id": 6,
+        "name": "Wadgaon Sheri (low plains)",
+        "note": "Frequent waterlogging",
+        "sources": "TimesOfIndia",
+        "latitude": 18.550441,
+        "longitude": 73.917167
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.941667,
+          18.496667
+        ]
+      },
+      "properties": {
+        "id": 7,
+        "name": "Hadapsar / Mundhwa (Handewadi Road / Chintamani Nagar)",
+        "note": "Industrial/residential waterlogging hotspots",
+        "sources": "TimesOfIndia, local reports",
+        "latitude": 18.496667,
+        "longitude": 73.941667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.94361,
+          18.55222
+        ]
+      },
+      "properties": {
+        "id": 8,
+        "name": "Kharadi main (low underpasses)",
+        "note": "Underpass flooding & drainage overflow",
+        "sources": "TimesOfIndia",
+        "latitude": 18.55222,
+        "longitude": 73.94361
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.86,
+          18.54
+        ]
+      },
+      "properties": {
+        "id": 9,
+        "name": "Nagar Road — SPPU / FC Road junctions",
+        "note": "Sections near SPPU and FC Road often waterlogged",
+        "sources": "TimesOfIndia",
+        "latitude": 18.54,
+        "longitude": 73.86
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.886,
+          18.5415
+        ]
+      },
+      "properties": {
+        "id": 10,
+        "name": "Canal Road / SPPU Chowk area",
+        "note": "Pooling near university junctions",
+        "sources": "Local news",
+        "latitude": 18.5415,
+        "longitude": 73.886
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.822792,
+          18.606087
+        ]
+      },
+      "properties": {
+        "id": 11,
+        "name": "Kasarwadi (near Mula)",
+        "note": "Pimpri-Chinchwad riverine pocket",
+        "sources": "PunekarNews",
+        "latitude": 18.606087,
+        "longitude": 73.822792
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.8009,
+          18.6298
+        ]
+      },
+      "properties": {
+        "id": 12,
+        "name": "Pimpri central / Ramai Nagar",
+        "note": "PCMC low-lying pockets",
+        "sources": "PunekarNews",
+        "latitude": 18.6298,
+        "longitude": 73.8009
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.801,
+          18.535
+        ]
+      },
+      "properties": {
+        "id": 13,
+        "name": "Bopodi / Dapodi riverbank sections",
+        "note": "Banks of Mula river waterlogging",
+        "sources": "Disaster Plan 2019",
+        "latitude": 18.535,
+        "longitude": 73.801
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.82,
+          18.502
+        ]
+      },
+      "properties": {
+        "id": 14,
+        "name": "Karvenagar / Sinhagad Road (lower stretches)",
+        "note": "Road sections and adjacent low pockets",
+        "sources": "PMC list",
+        "latitude": 18.502,
+        "longitude": 73.82
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.856,
+          18.511
+        ]
+      },
+      "properties": {
+        "id": 15,
+        "name": "Narayan Peth / Kasba Peth pockets",
+        "note": "Old city flash floods and drains overflow",
+        "sources": "Local reports",
+        "latitude": 18.511,
+        "longitude": 73.856
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.78,
+          18.559
+        ]
+      },
+      "properties": {
+        "id": 16,
+        "name": "Baner Road nullah overflow spots",
+        "note": "Nullah overflows near Baner",
+        "sources": "Local news",
+        "latitude": 18.559,
+        "longitude": 73.78
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.8589,
+          18.5414
+        ]
+      },
+      "properties": {
+        "id": 17,
+        "name": "Khadki underpass",
+        "note": "Repeated underpass submergence & traffic jams",
+        "sources": "TimesOfIndia, Traffic Police",
+        "latitude": 18.5414,
+        "longitude": 73.8589
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.909,
+          18.5678
+        ]
+      },
+      "properties": {
+        "id": 18,
+        "name": "Gunjan Chowk / Viman Nagar junction",
+        "note": "Traffic + waterlogging hotspot",
+        "sources": "Traffic Police",
+        "latitude": 18.5678,
+        "longitude": 73.909
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.8566,
+          18.5211
+        ]
+      },
+      "properties": {
+        "id": 19,
+        "name": "Laxmi Road / Market stretches (old city)",
+        "note": "Commercial street flooding during heavy rains",
+        "sources": "Local news",
+        "latitude": 18.5211,
+        "longitude": 73.8566
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.85,
+          18.47
+        ]
+      },
+      "properties": {
+        "id": 20,
+        "name": "Satara Road / Solapur Road low sections",
+        "note": "Arterial flooding reported",
+        "sources": "TimesOfIndia",
+        "latitude": 18.47,
+        "longitude": 73.85
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.967,
+          18.577
+        ]
+      },
+      "properties": {
+        "id": 21,
+        "name": "Wagholi / Kesnand–Wagholi stretch",
+        "note": "Industrial route waterlogging",
+        "sources": "TimesOfIndia",
+        "latitude": 18.577,
+        "longitude": 73.967
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.8745,
+          18.5286
+        ]
+      },
+      "properties": {
+        "id": 22,
+        "name": "Pune Station surrounding roads",
+        "note": "Severe waterlogging near station in heavy rains",
+        "sources": "TimesOfIndia",
+        "latitude": 18.5286,
+        "longitude": 73.8745
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.7389,
+          18.5913
+        ]
+      },
+      "properties": {
+        "id": 23,
+        "name": "Hinjewadi main road / Wakad junctions",
+        "note": "Flooding/traffic in Hinjewadi during heavy downpours",
+        "sources": "TimesOfIndia",
+        "latitude": 18.5913,
+        "longitude": 73.7389
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.815,
+          18.444
+        ]
+      },
+      "properties": {
+        "id": 24,
+        "name": "Dhayari low pockets / Ghugaon",
+        "note": "Frequent water accumulation",
+        "sources": "TimesOfIndia",
+        "latitude": 18.444,
+        "longitude": 73.815
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.78,
+          18.512
+        ]
+      },
+      "properties": {
+        "id": 25,
+        "name": "Pashan / Pashan Road low nodes",
+        "note": "Pashan had high rainfall & pooling",
+        "sources": "TimesOfIndia",
+        "latitude": 18.512,
+        "longitude": 73.78
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.808,
+          18.507
+        ]
+      },
+      "properties": {
+        "id": 26,
+        "name": "Vadgaon (Vadgaon Chowk, Kothrud fringe)",
+        "note": "Local low-lying pockets",
+        "sources": "Traffic Police",
+        "latitude": 18.507,
+        "longitude": 73.808
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.997,
+          18.456
+        ]
+      },
+      "properties": {
+        "id": 27,
+        "name": "Uruli Kanchan / Loni Kalbhor stretches",
+        "note": "Outskirts flooding when catchment rains",
+        "sources": "TimesOfIndia",
+        "latitude": 18.456,
+        "longitude": 73.997
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.867,
+          18.45
+        ]
+      },
+      "properties": {
+        "id": 28,
+        "name": "Katraj–Kondhwa Road",
+        "note": "Reported waterlogging and traffic",
+        "sources": "Traffic Police",
+        "latitude": 18.45,
+        "longitude": 73.867
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.906,
+          18.541
+        ]
+      },
+      "properties": {
+        "id": 29,
+        "name": "Gunjan Chowk / Khadki area (alternate)",
+        "note": "Another busy junction cited for flooding",
+        "sources": "Traffic Police",
+        "latitude": 18.541,
+        "longitude": 73.906
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.9147,
+          18.5052
+        ]
+      },
+      "properties": {
+        "id": 30,
+        "name": "Magarpatta / Hadapsar fringe low spots",
+        "note": "Local drainage problems near Magarpatta",
+        "sources": "Local news",
+        "latitude": 18.5052,
+        "longitude": 73.9147
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.844,
+          18.544
+        ]
+      },
+      "properties": {
+        "id": 31,
+        "name": "Wakadewadi / New Sangamwadi Road",
+        "note": "Persistent waterlogging spot",
+        "sources": "Traffic Police",
+        "latitude": 18.544,
+        "longitude": 73.844
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.8795,
+          18.5435
+        ]
+      },
+      "properties": {
+        "id": 32,
+        "name": "Yerawada — Ektanagari / Omkareshwar Temple area",
+        "note": "Listed among PMC 41 spots",
+        "sources": "FreePressJournal, HindustanTimes",
+        "latitude": 18.5435,
+        "longitude": 73.8795
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.86,
+          18.542
+        ]
+      },
+      "properties": {
+        "id": 33,
+        "name": "Bhide Bridge (river bank)",
+        "note": "Riverbank spot included in PMC list",
+        "sources": "FreePressJournal",
+        "latitude": 18.542,
+        "longitude": 73.86
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.815,
+          18.513
+        ]
+      },
+      "properties": {
+        "id": 34,
+        "name": "Shivane Bridge area (riverbank)",
+        "note": "Riverbank flooding reported",
+        "sources": "FreePressJournal",
+        "latitude": 18.513,
+        "longitude": 73.815
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.884,
+          18.4505
+        ]
+      },
+      "properties": {
+        "id": 35,
+        "name": "Kondhwa low pockets (Kondhwa Budruk)",
+        "note": "Waterlogging in Kondhwa low sections",
+        "sources": "HindustanTimes",
+        "latitude": 18.4505,
+        "longitude": 73.884
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.944,
+          18.501
+        ]
+      },
+      "properties": {
+        "id": 36,
+        "name": "Mundhwa Road (near Uruli), low spots",
+        "note": "Flooded stretches in Mundhwa/Hadapsar",
+        "sources": "TimesOfIndia",
+        "latitude": 18.501,
+        "longitude": 73.944
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.84,
+          18.5
+        ]
+      },
+      "properties": {
+        "id": 37,
+        "name": "Gultekdi / Market Yards low nodes",
+        "note": "Market areas prone to pooling",
+        "sources": "Traffic Police",
+        "latitude": 18.5,
+        "longitude": 73.84
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.7805,
+          18.5595
+        ]
+      },
+      "properties": {
+        "id": 38,
+        "name": "Baner–Pashan nullah outlets",
+        "note": "Nullah outlets that overflow",
+        "sources": "Local news",
+        "latitude": 18.5595,
+        "longitude": 73.7805
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.916,
+          18.558
+        ]
+      },
+      "properties": {
+        "id": 39,
+        "name": "Keshavnagar / Kharadi fringe",
+        "note": "Reported waterlogging and traffic stranded",
+        "sources": "TimesOfIndia",
+        "latitude": 18.558,
+        "longitude": 73.916
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.938,
+          18.5045
+        ]
+      },
+      "properties": {
+        "id": 40,
+        "name": "Hadapsar — Chintamani Nagar / Handewadi stretch",
+        "note": "Repeated waterlogging reported",
+        "sources": "Local videos/IG",
+        "latitude": 18.5045,
+        "longitude": 73.938
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.972,
+          18.578
+        ]
+      },
+      "properties": {
+        "id": 41,
+        "name": "Wagholi — Kesnand junction",
+        "note": "Industrial arterial waterlogging",
+        "sources": "TimesOfIndia",
+        "latitude": 18.578,
+        "longitude": 73.972
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.9,
+          18.54
+        ]
+      },
+      "properties": {
+        "id": 42,
+        "name": "Koregaon Park adjacent low pockets",
+        "note": "Some park-adjacent roads see pooling",
+        "sources": "Local reports",
+        "latitude": 18.54,
+        "longitude": 73.9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.8825,
+          18.4435
+        ]
+      },
+      "properties": {
+        "id": 43,
+        "name": "Kondhwa-Budruk underpasses",
+        "note": "Low underpass nodes recorded",
+        "sources": "PMC list",
+        "latitude": 18.4435,
+        "longitude": 73.8825
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.785,
+          18.508
+        ]
+      },
+      "properties": {
+        "id": 44,
+        "name": "Wadgaonsheri / Bavdhan fringe",
+        "note": "Flash floods reported in extreme events",
+        "sources": "TimesOfIndia",
+        "latitude": 18.508,
+        "longitude": 73.785
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.919,
+          18.582
+        ]
+      },
+      "properties": {
+        "id": 45,
+        "name": "Lohegaon / Airport approach low stretches",
+        "note": "Outskirts waterlogging affecting approach roads",
+        "sources": "TimesOfIndia",
+        "latitude": 18.582,
+        "longitude": 73.919
+      }
+    }
+  ],
+  "metadata": {
+    "total_zones": 45,
+    "region": "Pune, Maharashtra",
+    "generated_at": "2025-11-06T15:22:23.928491",
+    "coordinate_system": "WGS84"
+  }
+}

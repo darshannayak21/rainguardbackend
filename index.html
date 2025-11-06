@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pune Live Rain Heatmap - RainViewer + AccuWeather</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <h1><i class="fas fa-cloud-rain"></i> Pune Weather</h1>
+                <p class="subtitle">Live Rain Heatmap & Forecast</p>
+            </div>
+
+            <!-- Current Weather Card -->
+            <div class="weather-card current-weather">
+                <h2>Current Conditions</h2>
+                <div class="weather-content">
+                    <div class="temperature-display">
+                        <span class="temp-value" id="currentTemp">--</span>
+                        <span class="temp-unit">°C</span>
+                    </div>
+                    <p class="weather-description" id="currentDesc">Loading...</p>
+                    <div class="weather-details">
+                        <div class="detail-item">
+                            <i class="fas fa-droplet"></i>
+                            <span class="label">Humidity</span>
+                            <span class="value" id="humidity">--%</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-wind"></i>
+                            <span class="label">Wind</span>
+                            <span class="value" id="windSpeed">-- km/h</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-compress"></i>
+                            <span class="label">Pressure</span>
+                            <span class="value" id="pressure">-- mb</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-eye"></i>
+                            <span class="label">Visibility</span>
+                            <span class="value" id="visibility">-- km</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-tint"></i>
+                            <span class="label">Dew Point</span>
+                            <span class="value" id="dewPoint">--°C</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-cloud"></i>
+                            <span class="label">Cloud Cover</span>
+                            <span class="value" id="cloudCover">--%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Wind & Precipitation -->
+            <div class="weather-card">
+                <h2>Wind & Precipitation</h2>
+                <div class="weather-content">
+                    <div class="detail-item full">
+                        <i class="fas fa-wind"></i>
+                        <span class="label">Wind Speed</span>
+                        <span class="value" id="windSpeedFull">-- km/h</span>
+                    </div>
+                    <div class="detail-item full">
+                        <i class="fas fa-wind"></i>
+                        <span class="label">Wind Gust</span>
+                        <span class="value" id="windGust">-- km/h</span>
+                    </div>
+                    <div class="detail-item full">
+                        <i class="fas fa-compass"></i>
+                        <span class="label">Wind Direction</span>
+                        <span class="value" id="windDir">--</span>
+                    </div>
+                    <div class="detail-item full">
+                        <i class="fas fa-cloud-rain"></i>
+                        <span class="label">Precipitation Type</span>
+                        <span class="value" id="precipType">None</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hourly Forecast -->
+            <div class="weather-card forecast">
+                <h2>📅 Hourly Forecast</h2>
+                <div class="forecast-grid" id="forecastGrid">
+                    <p>Loading forecast...</p>
+                </div>
+            </div>
+
+            <!-- Status -->
+            <div class="weather-card status">
+                <h2>Status</h2>
+                <p id="status">🔄 Initializing...</p>
+                <p id="lastUpdate">Updated: --</p>
+            </div>
+        </div>
+
+        <!-- Map Container -->
+        <div class="map-container">
+            <div id="map"></div>
+            
+            <!-- Controls -->
+            <div class="map-controls">
+                <h3>🗺️ Controls</h3>
+                <div class="control-group">
+                    <label>Radar Opacity</label>
+                    <input type="range" id="opacitySlider" min="0" max="100" value="70">
+                    <span id="opacityValue">70%</span>
+                </div>
+                <div class="control-group">
+                    <label>
+                        <input type="checkbox" id="toggleRain" checked>
+                        ☔ Rain Radar
+                    </label>
+                </div>
+                <div class="control-group">
+                    <label>
+                        <input type="checkbox" id="toggleSatellite">
+                        🛰️ Satellite
+                    </label>
+                </div>
+                <div class="control-group">
+                    <button id="elevationHeatmapBtn" class="btn-secondary" style="width: 100%; margin-bottom: 8px; background: rgba(255, 255, 255, 0.1); color: #fff; border: 1px solid rgba(255, 255, 255, 0.2); padding: 10px; border-radius: 5px; cursor: pointer; transition: all 0.3s;">
+                        🏔️ Elevation Heatmap
+                    </button>
+                    <div style="font-size: 10px; color: #a0a0a0; margin-top: 5px;">
+                        BLUE = Low | RED = High
+                    </div>
+                </div>
+                                <div class="control-group">
+                    <label>
+                        <input type="checkbox" id="floodZonesToggle">
+                        🌊 Commonly Flooded Zones
+                    </label>
+                </div>
+                                <!-- VIEW RAINFALL INFO BUTTON -->
+                <div class="control-group" style="margin-top: 10px;">
+                    <button id="viewRainfallBtn" class="rainfall-btn">
+                        🌧️ View Rainfall Info
+                    </button>
+                </div>
+                                <!-- FLOODED ZONES ANALYSIS BUTTON -->
+                <div class="control-group" style="margin-top: 10px;">
+                    <button id="floodedZonesAnalysisBtn" class="flooded-analysis-btn">
+                        🚨 Flooded Zones Analysis
+                    </button>
+                </div>
+
+            </div>
+
+            
+
+            <!-- Radar Animation Controls -->
+            <div class="animation-controls">
+                <button id="playBtn" class="btn-primary">▶️ Play</button>
+                <button id="prevBtn" class="btn-secondary">⏮️</button>
+                <button id="nextBtn" class="btn-secondary">⏭️</button>
+                <span id="frameInfo">Frame: 0/0</span>
+            </div>
+
+            <!-- Legend -->
+            <div class="legend">
+                <h4>🎨 Rain Intensity (mm/h)</h4>
+                <div class="legend-item">
+                    <div class="color" style="background: #00ff00;"></div>
+                    <span>🟢 No Rain</span>
+                </div>
+                <div class="legend-item">
+                    <div class="color" style="background: #0066ff;"></div>
+                    <span>🔵 Light</span>
+                </div>
+                <div class="legend-item">
+                    <div class="color" style="background: #ff9900;"></div>
+                    <span>🟠 Moderate</span>
+                </div>
+                <div class="legend-item">
+                    <div class="color" style="background: #ff0000;"></div>
+                    <span>🔴 Heavy</span>
+                </div>
+            </div>
+            <!-- FORECAST PANEL -->
+<div class="forecast-panel">
+    <button id="toggleForecast" class="forecast-btn">🔮 Next 24 Hours</button>
+    
+    <div id="forecastControls" class="forecast-controls" style="display: none;">
+        <div class="forecast-header">
+            <h3>⏰ Hourly Rain Forecast</h3>
+            <button id="closeForecast" class="close-forecast">×</button>
+        </div>
+        
+        <div class="slider-wrapper">
+            <label>Select Hour</label>
+            <input type="range" id="forecastSlider" min="0" max="24" value="0" class="forecast-slider">
+            <div class="time-display">
+                <span id="forecastTime">Now</span>
+                <span id="forecastHours">+0h</span>
+            </div>
+        </div>
+        
+        <div class="forecast-stats">
+            <div class="stat-item">
+                <span class="stat-label">🌧️ Rain</span>
+                <span class="stat-value" id="avgRain">-- mm</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">💧 Prob</span>
+                <span class="stat-value" id="avgProb">--%</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">🌡️ Temp</span>
+                <span class="stat-value" id="avgTemp">--°C</span>
+            </div>
+        </div>
+        
+        <div class="areas-forecast">
+            <h4>By Area</h4>
+            <div id="areasList" class="areas-list"></div>
+        </div>
+    </div>
+</div>
+        </div>
+    </div>
+<div id="rainfallModal" class="rainfall-modal" style="display: none;">
+        <div class="rainfall-modal-content">
+            <div class="rainfall-modal-header">
+                <h3>🌧️ Live Rainfall Data - Pune AWS Stations</h3>
+                <span class="rainfall-close">&times;</span>
+            </div>
+            <div class="rainfall-modal-body">
+                <div id="rainfallLoading" class="rainfall-loading">
+                    <div class="spinner"></div>
+                    <p>Loading live data from OpenWeather AWS...</p>
+                </div>
+                <div id="rainfallContent" class="rainfall-content" style="display: none;"></div>
+            </div>
+        </div>
+    </div>
+  
+    <div id="gemini-popup" class="popup">
+  <div class="popup-header">
+    <h2>🌧️ Flood Risk Analysis</h2>
+    <button onclick="closePopup()">×</button>
+  </div>
+  <div id="popup-body" class="popup-body">Analyzing flood data...</div>
+</div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="/static/app.js"></script>
+</body>
+</html>
