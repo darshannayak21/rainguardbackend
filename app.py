@@ -18,12 +18,7 @@ CORS(app)
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
-ACCUWEATHER_API_KEY = 'zpka_a600add7c6af41c79f60fa5aaf97713f_70cec833'
-PUNE_LOCATION_KEY = '204848'
-RAINVIEWER_API_URL = 'https://api.rainviewer.com/public/weather-maps.json'
-ELEVATION_FILE = 'pune_elevation.npy'
-OPENWEATHER_API_KEY = 'a6e085db933128a6a9ef2dff9dbaa508'  # Get free from openweathermap.org
-GEMINI_API_KEY = 'AIzaSyBMy7xKOH56nDNUea1gxC8EUzVGK-Kdcn4'
+
 genai.configure(api_key=GEMINI_API_KEY)
 
 
@@ -824,3 +819,4 @@ def health():
 if __name__ == '__main__':
     logger.info('🌧️ Starting Flask server...')
     app.run(debug=True, host='0.0.0.0', port=5000)
+
